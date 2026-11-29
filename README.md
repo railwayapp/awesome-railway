@@ -65,6 +65,7 @@ A list of starters built by the community using the [Railway button](https://doc
 - [Healthchecker](https://github.com/morgangallant/healthchecker): Healthchecker is a simple application to periodically send HTTP requests to an endpoint. If the endpoint returns an error, the application is marked as unhealthy and a notification is sent to Discord.
 - [Logs](https://github.com/morgangallant/logs): Logs is a service for maintaining personal logs by DM-ing a bot on Telegram. ([Demo](https://logs.morgangallant.com/))
 - [Scheduler](https://github.com/operandinc/scheduler): Scheduler is a simple job scheduler and CRON system, meant to be run as a singleton on Railway. Applications can schedule future jobs to be executed, and receive webhooks for firing CRON jobs.
+- [Spring AI RAG Starter](https://railway.com/deploy/spring-ai-rag-starter): Java RAG service (Spring Boot 4, Spring AI 2, pgvector) for asking questions about your own documents.
 
 ### Utilities
 A list of community-maintained utilities for everything Railway.
