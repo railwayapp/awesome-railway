@@ -70,6 +70,7 @@ A list of starters built by the community using the [Railway button](https://doc
 A list of community-maintained utilities for everything Railway.
   
 - [Setup Railway CLI Action](https://github.com/MadeByThePinsHub/setup-railway-cli-action) - A GitHub action to set up Railway CLI through either npm global install and install script for Linux and macOS. Additional features like version locking and building from source will be available in the future.
+- [StaticBox Railway Staging Check](https://github.com/staticbox-co/staticbox/tree/main/examples/railway) - A GitHub Actions workflow that opens your staging page in Chrome and verifies the deployed commit after Railway reports success.
 
 ### Videos
 A list of videos showcasing the use of Railway.
